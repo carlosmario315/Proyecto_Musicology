@@ -1,3 +1,5 @@
+/* Actividad 1 */
+
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap");
 
 * {
@@ -6,12 +8,14 @@
   box-sizing: border-box;
 }
 
+/* Actividad 2 */
+
 header {
   background-color: #303030;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 15px 40px;
+  padding: 10px 35px;
 }
 
 .lupa {
@@ -20,4 +24,29 @@ header {
 
 .logo {
   width: 100px;
+}
+
+/* Actividad 3 */
+
+.hero {
+  background-image: url(../assets/images/background.png);
+  background-size: cover;
+  background-position: center;
+  height: 550px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 50px 60px;
+}
+
+.hero-content {
+  max-width: 500px;
+}
+
+button {
+  background-color: #ff6309;
+  color: white;
+  display: inline-block;
+  width: 80px;
 }
