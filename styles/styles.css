@@ -5,3 +5,19 @@
   padding: 0;
   box-sizing: border-box;
 }
+
+header {
+  background-color: #303030;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+.lupa {
+  width: 25px;
+}
+
+.logo {
+  width: 100px;
+}
